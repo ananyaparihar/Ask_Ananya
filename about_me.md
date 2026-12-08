@@ -71,14 +71,6 @@ Do not describe a skill as expert-level unless a specific, demonstrated achievem
 - Multi-robot planning: Orders are distributed across a fleet of robots using a priority queue.
 - Links: GitHub https://github.com/ananyaparihar/Autonomous-Warehouse-Robot-Manager , info page https://ananyaparihar.github.io/The-Warehouse-Robot-Manager/ , live demo https://autonomous-warehouse-robot-manager.onrender.com
 
-### ElectAssist: AI-Powered Voter Assistance Platform
-- What it is: A conversational AI web application that answers election-related questions and gives accessible voter information. It also has an election timeline, a "How to Vote" step guide, and a voter-journey quiz.
-- Tech: Groq API (LLM), React, TypeScript, Vite, Vercel.
-- Languages: English, Hindi, Spanish, and French.
-- Recognition: Certificate of Appreciation at PromptWars Virtual Challenge 2 (Hack2Skill x Google for Developers, August 2026) for this GenAI solution.
-- Links: GitHub https://github.com/ananyaparihar/ElectAssist , live demo https://elect-assist.vercel.app/
-- Her exact share of the work is not specified in this profile.
-
 ### Smart Food Delivery Management System
 - What it is: An operating-systems project using C and Bash, covering scheduling, synchronization, and memory-management concepts, with a Flask-based interface.
 - Technologies: C, Bash, Makefile, GCC, Flask.
